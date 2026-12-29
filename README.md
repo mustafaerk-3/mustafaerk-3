@@ -15,9 +15,11 @@ Applications are built mainly with React, TypeScript, Tailwind CSS and Supabase.
 | Product | What it does |
 |---|---|
 | [TomoFleet](https://tomofleet.com) | Fleet management for car rental companies: reservations, vehicles, payments, maintenance and reporting. In use by paying clients. |
-| ClubOver | Management platform for tennis clubs and coaches: members, dues, lessons, attendance and tournaments. |
-| NCTactics | Football management application for coaches: squad, fixtures, injuries, GPS data and match statistics. |
+| [ClubOver](https://clubover.com) | Management platform for tennis clubs and coaches: members, dues, lessons, attendance and tournaments. |
+| [NC Tactics](https://nctactics.com) | Football management application for coaches: squad, fixtures, injuries, GPS data and match statistics. Website in Turkish. |
 | [mustafaerk.com](https://mustafaerk.com) | My personal website and blog. |
+
+I am also a co-founder of Green Line Angels. TomoFleet and ClubOver are presented in its [digital portfolio](https://www.glangels.eu/digital-solutions/portfolio).
 
 ## About the code
 
